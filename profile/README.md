@@ -1,4 +1,4 @@
-[![ALLIV. We focus on relationships.](banner.png)](https://allivlabs.github.io)
+[![ALLIV. We focus on relationships.](banner-orange.png)](https://allivlabs.github.io)
 
 우리는 관계에 집중합니다.
 
