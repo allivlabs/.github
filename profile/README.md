@@ -1,8 +1,6 @@
 [![ALLIV. We focus on relationships.](banner.png)](https://allivlabs.github.io)
 
-**ALLIV** is ally + live: a companion that lives alongside you. We focus on relationships.
-
-우리는 관계에 집중합니다. 곁에서 함께 살아가는 동반자를 만듭니다.
+우리는 관계에 집중합니다.
 
 | | What we make | 관계 |
 |---|---|---|
